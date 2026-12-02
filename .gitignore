@@ -1,0 +1,12 @@
+# build
+build/
+cmake-build-*/
+
+# python
+__pycache__/
+*.pyc
+
+# editors / os
+.idea/
+.DS_Store
+Thumbs.db

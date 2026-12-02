@@ -1,0 +1,27 @@
+{
+	"configurations": [
+		{
+			"name": "Windows",
+			"includePath": [
+				"${workspaceFolder}/src/include",
+				"${workspaceFolder}/build/windows-debug/_deps/raylib-src/src"
+			],
+			"compileCommands": "${workspaceFolder}/build/windows-debug/compile_commands.json",
+			"compilerPath": "C:/msys64/ucrt64/bin/clang++.exe",
+			"cppStandard": "c++20",
+			"intelliSenseMode": "windows-clang-x64"
+		},
+		{
+			"name": "Linux",
+			"includePath": [
+				"${workspaceFolder}/src/include",
+				"${workspaceFolder}/build/linux-debug/_deps/raylib-src/src"
+			],
+			"compileCommands": "${workspaceFolder}/build/linux-debug/compile_commands.json",
+			"compilerPath": "/usr/bin/clang++",
+			"cppStandard": "c++20",
+			"intelliSenseMode": "linux-clang-x64"
+		}
+	],
+	"version": 4
+}

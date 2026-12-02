@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width">
+	<title>__TITLE__</title>
+	<style>
+		body { margin: 0; overflow: hidden; background-color: black; }
+		canvas { display: block; border: 0; }
+	</style>
+</head>
+<body>
+	<canvas id="canvas" oncontextmenu="event.preventDefault()" tabindex="-1"></canvas>
+	<script>
+		var Module = { canvas: document.getElementById("canvas") };
+	</script>
+	{{{ SCRIPT }}}
+</body>
+</html>

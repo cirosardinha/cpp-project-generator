@@ -1,0 +1,45 @@
+plugins {
+    id 'com.android.application'
+}
+
+def gameAssets = layout.buildDirectory.dir('generated/gameAssets').get().asFile
+
+android {
+    namespace = '__APPID__'
+    compileSdk = 34
+    ndkVersion = '27.0.12077973'
+
+    defaultConfig {
+        applicationId = '__APPID__'
+        minSdk = 29
+        targetSdk = 34
+        versionCode = 1
+        versionName = '1.0'
+
+        ndk {
+            abiFilters.addAll(['arm64-v8a', 'x86_64'])
+        }
+    }
+
+    externalNativeBuild {
+        cmake {
+            path = 'CMakeLists.txt'
+            version = '4.1.2'
+        }
+    }
+
+    sourceSets {
+        main {
+            assets.srcDir(gameAssets)
+        }
+    }
+}
+
+tasks.register('copyGameAssets', Copy) {
+    from("${rootDir}/../resources")
+    into(new File(gameAssets, 'resources'))
+}
+
+tasks.configureEach { task ->
+    if (task.name.matches('merge.*Assets')) task.dependsOn('copyGameAssets')
+}

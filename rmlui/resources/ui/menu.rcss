@@ -1,0 +1,50 @@
+/* RmlUi has no default styles: block elements need display: block */
+body {
+	width: 100%;
+	height: 100%;
+	font-family: Rajdhani;
+	font-size: 24dp;
+	color: #f2f2f2;
+	background-color: #1b1f2a;
+}
+
+#panel {
+	display: block;
+	width: 320dp;
+	margin: 18% auto 0 auto;
+	text-align: center;
+}
+
+h1 {
+	display: block;
+	font-size: 64dp;
+	font-weight: bold;
+	margin-bottom: 32dp;
+}
+
+p {
+	display: block;
+	margin-top: 16dp;
+	font-size: 20dp;
+	color: #9aa3b2;
+}
+
+button {
+	display: block;
+	width: 100%;
+	padding: 12dp 0;
+	font-size: 32dp;
+	font-weight: bold;
+	text-align: center;
+	color: #ffffff;
+	background-color: #3b6fd4;
+	border-radius: 6dp;
+}
+
+button:hover {
+	background-color: #4f86ee;
+}
+
+button:active {
+	background-color: #2f5bb0;
+}
